@@ -1,0 +1,7 @@
+{
+  "name": "logicuniverse",
+  "version": "0.1.1",
+  "description": "The logic embryo of LogicUniverse. Please use @logicuniverse/logic-ir instead.",
+  "homepage": "https://logicuniverse.org",
+  "license": "Apache-2.0"
+}
